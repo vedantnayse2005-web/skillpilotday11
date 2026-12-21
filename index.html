@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f7fb">
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="weather-app">
+      <header class="app-header">
+        <a class="brand" href="#" aria-label="Weather Now home">
+          <span class="brand-icon" aria-hidden="true">☀</span>
+          <span>weather<span class="brand-accent">now</span></span>
+        </a>
+        <p class="header-note">A little clarity for your day</p>
+      </header>
+
+      <section class="weather-panel" aria-labelledby="page-title">
+        <div class="panel-heading">
+          <p class="eyebrow">YOUR LOCAL FORECAST</p>
+          <h1 id="page-title">How's the weather?</h1>
+          <p class="intro">Find current conditions for any city around the world.</p>
+        </div>
+
+        <form class="search-form" id="search-form">
+          <label class="sr-only" for="city-input">City name</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="city-input"
+            name="city"
+            type="search"
+            placeholder="Try a city, like Tokyo"
+            autocomplete="off"
+            required
+          >
+          <button type="submit" id="search-button">Check weather</button>
+        </form>
+
+        <p class="status-message" id="status-message" role="status" aria-live="polite">
+          Enter a city to see its current weather.
+        </p>
+
+        <article class="weather-card" id="weather-card" aria-live="polite" hidden>
+          <div class="weather-card-top">
+            <div>
+              <p class="eyebrow">CURRENT WEATHER</p>
+              <h2 class="location" id="location"></h2>
+              <p class="local-time" id="local-time"></p>
+            </div>
+            <span class="weather-icon" id="weather-icon" aria-hidden="true"></span>
+          </div>
+
+          <div class="temperature-row">
+            <p class="temperature"><span id="temperature"></span><span class="degree">°</span></p>
+            <div class="condition-block">
+              <p class="condition" id="condition"></p>
+              <p class="feels-like">Feels like <span id="feels-like"></span>°</p>
+            </div>
+          </div>
+
+          <div class="weather-details">
+            <div class="detail">
+              <span class="detail-icon" aria-hidden="true">◉</span>
+              <div><p class="detail-label">Humidity</p><p class="detail-value"><span id="humidity"></span>%</p></div>
+            </div>
+            <div class="detail">
+              <span class="detail-icon" aria-hidden="true">↗</span>
+              <div><p class="detail-label">Wind</p><p class="detail-value"><span id="wind"></span> km/h</p></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <footer class="app-footer">Weather data provided by Open-Meteo</footer>
+    </main>
+  </body>
+</html>
