@@ -49,7 +49,6 @@ input {
   align-items: center;
   gap: 10px;
   color: #1d2b3c;
-  text-decoration: none;
   font-size: 19px;
   font-weight: 750;
   letter-spacing: -0.7px;
@@ -190,6 +189,10 @@ h1 {
 
 .status-message[data-state="error"] {
   color: #bd4d4d;
+}
+
+.status-message[data-state="success"] {
+  color: #2f7d5b;
 }
 
 .weather-card {
